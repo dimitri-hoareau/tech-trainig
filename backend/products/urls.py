@@ -1,7 +1,6 @@
 from django.urls import path
-
-from products.views import ProductView
+from products.views import ProductListView
 
 urlpatterns = [
-    path("stock", ProductView),
+    path('', ProductListView.as_view(), name='product-list'),
 ]
